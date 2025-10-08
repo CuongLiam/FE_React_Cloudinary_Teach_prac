@@ -1,0 +1,37 @@
+$maxWContent: 1080px;
+$headerH: 60px;
+$footerH: 120px;
+
+.home_page {
+    width: 100vw;
+
+    header {
+        width: 100%;
+        height: $headerH;
+        display: flex;
+        justify-content: center;
+
+        .content {
+            width: $maxWContent;
+        }
+    }
+
+    #container {
+        display: flex;
+        justify-content: center;
+        height: calc(100vh - $headerH);
+        .content {
+            width: $maxWContent;
+        }
+    }
+
+    footer {
+        display: flex;
+        justify-content: center;
+        height: $footerH;
+
+        .content {
+            width: $maxWContent;
+        }
+    }
+}

@@ -1,0 +1,124 @@
+header {
+    background-color: white;
+    position: sticky;
+    top: 0;
+
+    .content {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        img {
+            height: 60px;
+        }
+
+        .menu-btn {
+            color: red;
+            cursor: pointer;
+            font-size: 20px;
+        }
+
+        .media_box {
+            height: 100%;
+            display: flex;
+            align-items: center;
+
+            .item {
+                display: flex;
+                align-items: center;
+                font-size: 10px;
+                cursor: pointer;
+
+                position: relative;
+
+                i {
+                    font-size: 2em;
+                    color: red;
+                    margin-right: 5px;
+                }
+
+                &:last-child {
+                    i {
+                        margin-right: 12px;
+                    }
+                }
+
+                .text_box {
+                    font-size: 1.5em;
+                    color: red;
+
+                    p {
+                        &:first-child {}
+
+                        &:last-child {}
+                    }
+                }
+
+                .cart_count {
+                    position: absolute;
+                    top: 0;
+                    left: 30%;
+                    width: 1.5em;
+                    height: 1.5em;
+                    font-size: 1em;
+                    background-color: yellow;
+                    color: black;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    border-radius: 50%;
+                    border: 1px solid red;
+                }
+
+            }
+        }
+
+        .user_box {
+            width: 100px;
+            height: 100%;
+            display: flex;
+            align-items: center;
+
+            .login {}
+
+            .unlogin {
+                height: 100%;
+                display: flex;
+                align-items: center;
+                .unlogin-content {
+                    background-color: rgba(220, 218, 218, 0.612);
+                    padding: 2px;
+                    display: flex;
+                    align-items: center;
+                    font-size: 10px;
+                    cursor: pointer;
+                    border-radius: 5px;
+
+                    i {
+                        font-size: 2em;
+                        color: red;
+                        margin-right: 5px;
+                    }
+
+                    &:last-child {
+                        i {
+                            margin-right: 12px;
+                        }
+                    }
+
+                    .text_box {
+                        font-size: 1.5em;
+                        color: red;
+
+                        p {
+                            &:first-child {}
+
+                            &:last-child {}
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
